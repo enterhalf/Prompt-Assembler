@@ -1,0 +1,1 @@
+title Prompt Assembler && .venv\Scripts\activate && streamlit run app.py
